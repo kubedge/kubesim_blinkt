@@ -52,6 +52,12 @@ updates:
       hooks:
         patterns: ["*"]
 
+  - package-ecosystem: "cargo"
+    directory: "/rust-blinkt"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+
 # The stack's entry, once the block at the top is uncommented. `registries:` makes the
 # resolve work. The `cooldown` exclude stops a downgrade: Dependabot holds a new git tag
 # back for its cooldown and does not compare against the current pin, so for three days
